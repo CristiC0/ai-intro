@@ -2,3 +2,4 @@ shamefullyHoist: true
 
 allowBuilds:
   esbuild: true
+  playwright-chromium: false  # browser fetched on demand for `pnpm export`, not in CI

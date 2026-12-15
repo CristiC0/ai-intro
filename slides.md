@@ -1,6 +1,8 @@
 ---
 theme: none
-title: 'Inteligența artificială la birou'
+title: 'AI la birou · Ghid practic'
+titleTemplate: '%s'
+favicon: favicon.svg
 info: 'Reguli și sfaturi pentru folosirea asistenților AI în sectorul public din Republica Moldova.'
 layout: cover
 kicker: Ghid practic · CRAP
