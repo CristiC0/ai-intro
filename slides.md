@@ -18,9 +18,9 @@ fonts:
 Reguli și sfaturi pentru angajații din sectorul public.
 
 <!--
-Bună ziua. În următoarea jumătate de oră vorbim despre asistenții AI de tip chat: ChatGPT, Claude și celelalte.
+Astăzi vom discuta despre noțiunile introductive de inteligență artificială (AI) și modul în care o putem utiliza eficient în activitatea de birou.
 
-Nu e o prelegere tehnică. Nu aveți nevoie să știți cum sunt construite. Vreau să plecați cu trei lucruri: ce date nu introduceți niciodată, cum cereți ca să primiți un răspuns util și ce verificați înainte să semnați.
+Scopul nostru este să învățăm să folosim inteligența artificială în mod responsabil, sigur și eficient, astfel încât să ne sprijine în activitatea profesională de zi cu zi.
 -->
 
 ---
@@ -58,11 +58,7 @@ Sarcini de birou, făcute corect cu AI.
 </div>
 
 <!--
-Acesta e traseul. Începem cu foarte puțină teorie, doar cât să înțelegem de ce există regulile.
-
-Apoi trecem la date, care e partea cea mai importantă. Urmează cum lucrăm și cum cerem, cum îl personalizăm și cum folosim proiectele. La final vedem câteva sarcini reale, de la cap la coadă.
-
-Verificarea nu are capitol separat. O facem de fiecare dată când apare, acolo unde are sens.
+Ne vom concentra pe câteva aspecte esențiale:
 -->
 
 ---
@@ -75,9 +71,9 @@ kicker: Regula de bază
 Orice text produs cu AI devine documentul tău în clipa în care îl trimiți sau îl semnezi.
 
 <!--
-Dacă rețineți o singură frază din toată prelegerea, să fie aceasta.
+Regula principală:
 
-Asistentul vă poate scrie prima variantă a unui răspuns, a unui rezumat, a unei scrisori. Dar în momentul în care o trimiteți, nu mai e textul lui. E al vostru și al instituției.
+AI vă poate scrie prima variantă a unui răspuns, a unui rezumat, a unei scrisori. Dar în momentul în care o trimiteți, nu mai e textul lui. E al vostru și al instituției.
 
 De aici vin toate celelalte reguli: ce îi dăm, cum îi cerem și ce verificăm.
 -->
@@ -90,10 +86,6 @@ number: '01'
 # Cum funcționează, pe scurt
 
 Doar cât îți trebuie ca să înțelegi regulile.
-
-<!--
-Primul capitol e scurt. Două idei, atât.
--->
 
 ---
 kicker: Cum funcționează
@@ -124,13 +116,21 @@ Legea nr. 190/1994 a fost citată ani la rând. Sună corect. E **abrogată** di
 </div>
 
 <!--
-Cum funcționează un asistent AI? Gândiți-vă la tastatura telefonului. Când scrieți un mesaj, vă propune trei cuvinte deasupra tastelor: pe cele care urmează de obicei după ce ați scris.
+Cum funcționează un asistent AI?
 
-Asistentul face același lucru, doar că a citit o cantitate enormă de text. Nu caută răspunsul într-o bază de date. Scrie, cuvânt cu cuvânt, ce urmează cel mai des.
+Să ne gândim la tastatura telefonului. Când scriem un mesaj, aceasta ne sugerează ce cuvânt ar putea urma.
 
-Exemplul de aici e real. Ani de zile, petițiile din Moldova s-au examinat potrivit Legii nr. 190 din 1994. E în mii de documente, deci e continuarea cea mai probabilă. Numai că legea a fost abrogată în 2019, odată cu intrarea în vigoare a Codului administrativ.
+Un asistent AI funcționează într-un mod asemănător, doar că este antrenat cu o cantitate foarte mare de texte și informații.
 
-Asta e ideea de reținut: asistentul alege ce sună firesc, nu ce e adevărat. De cele mai multe ori cele două coincid. Când nu coincid, răspunsul sună la fel de sigur.
+Atunci când îi adresăm o întrebare, AI-ul generează un răspuns alegând, pas cu pas, cuvintele care se potrivesc cel mai bine în acel context.
+
+Dar aici trebuie să fim atenți!
+
+AI-ul nu garantează că informația este adevărată. Uneori poate oferi informații vechi, greșite sau chiar inventate, dar să le prezinte cu multă siguranță.
+
+De exemplu, poate indica o lege care a fost valabilă în trecut, dar care între timp a fost abrogată. Exemplul de aici e real. Ani de zile, petițiile din Moldova s-au examinat potrivit Legii nr. 190 din 1994. E în mii de documente, deci e continuarea cea mai probabilă. Numai că legea a fost abrogată în 2019, odată cu intrarea în vigoare a Codului administrativ.
+
+AI-ul ne poate ajuta să lucrăm mai repede, dar nu trebuie să considerăm automat că tot ce spune este corect. Verificăm întotdeauna informațiile importante!
 -->
 
 ---
@@ -169,7 +169,7 @@ Potrivit art. 60 din textul atașat, termenul general este de **30 de zile**. Po
 </ChatWindow>
 
 <!--
-A doua idee: asistentul are două surse. Memoria lui, adică ce a citit cândva, și ce îi dați voi în conversație.
+A doua idee: AI are două surse. Memoria lui, adică ce a citit cândva, și ce îi dați voi în conversație.
 
 Din memorie, riscul e cel de pe slide-ul anterior: o lege veche sau un articol inventat. Când îi atașați documentul și îi cereți să răspundă doar din el, răspunsul se sprijină pe text. Și, foarte important, îl puteți verifica: deschideți documentul și căutați articolul 60.
 
@@ -215,7 +215,7 @@ Pentru tot ce încarci se aplică aceleași reguli de date.
 </Callout>
 
 <!--
-Ce îi puteți da asistentului, concret?
+Ce îi puteți da AI-ului, concret?
 
 Text, lipit direct în conversație. Este forma cu care lucrează cel mai bine.
 
@@ -229,7 +229,7 @@ Vocea: în ambele aplicații puteți vorbi în loc să scrieți, util pe telefon
 
 Și paginile web: îi dați un link sau îi cereți să caute pe internet.
 
-Un singur avertisment, valabil pentru toate: ce încărcați pleacă la fel ca un text scris. Regulile de date din capitolul trei se aplică și pozelor, și fișierelor.
+Un singur avertisment, valabil pentru toate: ce încărcați pleacă la fel ca un text scris.
 -->
 
 ---
@@ -272,7 +272,7 @@ number: '02'
 Limitele pe care trebuie să le ai mereu în minte.
 
 <!--
-Al doilea capitol: limitele. Nu ca să vă sperii, ci ca să știți unde să fiți atenți.
+Al doilea capitol: limitele. Unde să fiți atenți.
 -->
 
 ---
@@ -380,11 +380,11 @@ kicker: Testul simplu
 Dacă răspunsul este nu, textul nu intră într-un instrument AI public.
 
 <!--
-Un test pe care îl puteți face în două secunde, înainte de orice lipire în chat.
+Un test pe care îl puteți face în două secunde, înainte de orice inserare în chat.
 
 Dacă textul ar putea apărea mâine pe site-ul instituției fără probleme, îl puteți folosi. Dacă nu, nu îl introduceți într-un instrument public.
 
-De ce? Pentru că un text lipit într-un chat pleacă pe serverele unei firme private, de obicei din afara țării. Nu mai controlați ce se întâmplă cu el.
+De ce? Pentru că un text inserat într-un chat pleacă pe serverele unei firme private, de obicei din afara țării. Nu mai controlați ce se întâmplă cu el.
 -->
 
 ---
@@ -482,7 +482,7 @@ kicker: Reguli pentru date
 
 
 <!--
-Două setări pe care merită să le verificați chiar azi, după prelegere.
+Două setări pe care merită să le verificați.
 
 Prima: antrenarea. Implicit, mai multe instrumente pot folosi conversațiile voastre ca să-și îmbunătățească modelele. Puteți opri asta din setări; pe slide aveți calea pentru fiecare.
 
@@ -823,17 +823,15 @@ kicker: Cum ceri · CO-STAR
 </style>
 
 <!--
-Acum construim o cerere pas cu pas, literă cu literă, pe un exemplu din domeniul nostru.
-
 Pornim de la cererea pe care o scrie aproape oricine: "Scrie ceva despre bullying pentru părinți". Răspunsul va fi un text general, care putea fi scris pentru orice țară și orice vârstă.
 
 [click] C, contextul: cine sunteți și ce s-a întâmplat. Fără nume, fără școală concretă.
 
 [click] O, obiectivul: ce trebuie să rezulte. O scrisoare cu un scop clar.
 
-[click] S, stilul: simplu, fără jargon.
+[click] S, stilul: simplu, fără termeni de specialitate.
 
-[click] T, tonul: calm, empatic, nu alarmist. Pentru un subiect sensibil contează enorm.
+[click] T, tonul: calm, empatic, nu alarmant. Pentru un subiect sensibil contează enorm.
 
 [click] A, audiența: cine citește. Părinți ai copiilor de zece, unsprezece ani.
 
@@ -938,7 +936,7 @@ Ambele instrumente au un câmp de instrucțiuni generale. Ce scrieți acolo se a
 
 Ce merită pus acolo: domeniul în care lucrați, limba, cu diacritice, lungimea răspunsurilor, ce să nu facă. Uitați-vă la exemplul din dreapta: patru fraze care schimbă fiecare răspuns de acum înainte. Ultima e cea mai valoroasă: "nu inventa, întreabă-mă".
 
-Atenție: instrucțiunile sunt tot date trimise firmei. Puneți rolul, nu numele, IDNP-ul sau telefonul vostru.
+Atenție: instrucțiunile sunt tot date trimise furnizorului. Puneți rolul, nu numele, IDNP-ul sau telefonul vostru.
 -->
 
 ---
@@ -1241,12 +1239,16 @@ Răspunsul pare gata de trimis. Nu este încă.
 <ChatWindow title="Răspunsuri la petiții">
 <ChatMsg from="you">
 
-[Petiționarul] semnalează că iluminatul stradal de pe [strada] nu funcționează de trei luni.
+Iluminatul stradal de pe [strada], spre [instituția de învățământ], nu funcționează de trei luni. Solicit repararea lui.
 
 </ChatMsg>
 <ChatMsg from="ai">
 
-Model folosit: 2. **Cu privire la:** readresarea petiției... În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat [DE COMPLETAT: autoritatea competentă] în 5 zile lucrătoare...
+Model folosit: 2, pentru că iluminatul stradal nu ține de competența instituției.
+
+**Cu privire la:** readresarea petiției către autoritatea competentă
+
+...ține de competența [DE COMPLETAT: autoritatea competentă]. În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat...
 
 </ChatMsg>
 </ChatWindow>
@@ -1254,7 +1256,11 @@ Model folosit: 2. **Cu privire la:** readresarea petiției... În conformitate c
 <!--
 Acum folosim proiectul. Deschidem o conversație nouă în el și lipim petiția, deja anonimizată. Nu mai scriem nimic altceva: rolul, tonul, legea și structura sunt deja acolo.
 
-Petiția e despre iluminatul stradal, care nu ține de competența noastră. Asistentul a recunoscut asta, a ales modelul de readresare și a citat articolul 74: cinci zile lucrătoare. Scrisoarea arată ca una de-a noastră: antet, număr, "cu privire la", semnătură. Iar autoritatea competentă, care nu era în fișiere, a marcat-o "de completat" în loc s-o ghicească.
+Exemplul e petiția B din kit. O locuitoare semnalează că iluminatul stradal dintre stația de autobuz și școală nu funcționează de trei luni. Iluminatul stradal nu ține de competența noastră.
+
+Observați prima linie a răspunsului: "Model folosit: 2", cu motivul. Asistentul a recunoscut că petiția trebuie readresată, a ales scrisoarea-model de readresare și a citat articolul 74: cinci zile lucrătoare.
+
+Scrisoarea arată ca una de-a noastră: antet, număr, "cu privire la", semnătură, executor. Iar autoritatea competentă, care nu era în fișiere, a marcat-o "de completat" în loc s-o ghicească.
 
 Pare gata de trimis. Nu este încă. Urmează verificarea.
 

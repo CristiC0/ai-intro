@@ -17,9 +17,9 @@ PE SLIDE:
   Reguli și sfaturi pentru angajații din sectorul public.
 
 NOTIȚE:
-  Bună ziua. În următoarea jumătate de oră vorbim despre asistenții AI de tip chat: ChatGPT, Claude și celelalte.
+  Astăzi vom discuta despre noțiunile introductive de inteligență artificială (AI) și modul în care o putem utiliza eficient în activitatea de birou.
 
-  Nu e o prelegere tehnică. Nu aveți nevoie să știți cum sunt construite. Vreau să plecați cu trei lucruri: ce date nu introduceți niciodată, cum cereți ca să primiți un răspuns util și ce verificați înainte să semnați.
+  Scopul nostru este să învățăm să folosim inteligența artificială în mod responsabil, sigur și eficient, astfel încât să ne sprijine în activitatea profesională de zi cu zi.
 
 ==============================================================================
 SLIDE 2 · conținut
@@ -36,11 +36,7 @@ PE SLIDE:
   * Cazuri reale: Sarcini de birou, făcute corect cu AI.
 
 NOTIȚE:
-  Acesta e traseul. Începem cu foarte puțină teorie, doar cât să înțelegem de ce există regulile.
-
-  Apoi trecem la date, care e partea cea mai importantă. Urmează cum lucrăm și cum cerem, cum îl personalizăm și cum folosim proiectele. La final vedem câteva sarcini reale, de la cap la coadă.
-
-  Verificarea nu are capitol separat. O facem de fiecare dată când apare, acolo unde are sens.
+  Ne vom concentra pe câteva aspecte esențiale:
 
 ==============================================================================
 SLIDE 3 · mesaj principal
@@ -52,9 +48,9 @@ PE SLIDE:
   Orice text produs cu AI devine documentul tău în clipa în care îl trimiți sau îl semnezi.
 
 NOTIȚE:
-  Dacă rețineți o singură frază din toată prelegerea, să fie aceasta.
+  Regula principală:
 
-  Asistentul vă poate scrie prima variantă a unui răspuns, a unui rezumat, a unei scrisori. Dar în momentul în care o trimiteți, nu mai e textul lui. E al vostru și al instituției.
+  AI vă poate scrie prima variantă a unui răspuns, a unui rezumat, a unei scrisori. Dar în momentul în care o trimiteți, nu mai e textul lui. E al vostru și al instituției.
 
   De aici vin toate celelalte reguli: ce îi dăm, cum îi cerem și ce verificăm.
 
@@ -67,7 +63,7 @@ PE SLIDE:
   Doar cât îți trebuie ca să înțelegi regulile.
 
 NOTIȚE:
-  Primul capitol e scurt. Două idei, atât.
+  (fără notițe)
 
 ==============================================================================
 SLIDE 5 · conținut
@@ -83,13 +79,21 @@ PE SLIDE:
   [tastatură] Petițiile se examinează potrivit Legii nr. ... sugestii: 190/1994 / 116/2018 / 544/2001 (aleasă: 190/1994)
 
 NOTIȚE:
-  Cum funcționează un asistent AI? Gândiți-vă la tastatura telefonului. Când scrieți un mesaj, vă propune trei cuvinte deasupra tastelor: pe cele care urmează de obicei după ce ați scris.
+  Cum funcționează un asistent AI?
 
-  Asistentul face același lucru, doar că a citit o cantitate enormă de text. Nu caută răspunsul într-o bază de date. Scrie, cuvânt cu cuvânt, ce urmează cel mai des.
+  Să ne gândim la tastatura telefonului. Când scriem un mesaj, aceasta ne sugerează ce cuvânt ar putea urma.
 
-  Exemplul de aici e real. Ani de zile, petițiile din Moldova s-au examinat potrivit Legii nr. 190 din 1994. E în mii de documente, deci e continuarea cea mai probabilă. Numai că legea a fost abrogată în 2019, odată cu intrarea în vigoare a Codului administrativ.
+  Un asistent AI funcționează într-un mod asemănător, doar că este antrenat cu o cantitate foarte mare de texte și informații.
 
-  Asta e ideea de reținut: asistentul alege ce sună firesc, nu ce e adevărat. De cele mai multe ori cele două coincid. Când nu coincid, răspunsul sună la fel de sigur.
+  Atunci când îi adresăm o întrebare, AI-ul generează un răspuns alegând, pas cu pas, cuvintele care se potrivesc cel mai bine în acel context.
+
+  Dar aici trebuie să fim atenți!
+
+  AI-ul nu garantează că informația este adevărată. Uneori poate oferi informații vechi, greșite sau chiar inventate, dar să le prezinte cu multă siguranță.
+
+  De exemplu, poate indica o lege care a fost valabilă în trecut, dar care între timp a fost abrogată. Exemplul de aici e real. Ani de zile, petițiile din Moldova s-au examinat potrivit Legii nr. 190 din 1994. E în mii de documente, deci e continuarea cea mai probabilă. Numai că legea a fost abrogată în 2019, odată cu intrarea în vigoare a Codului administrativ.
+
+  AI-ul ne poate ajuta să lucrăm mai repede, dar nu trebuie să considerăm automat că tot ce spune este corect. Verificăm întotdeauna informațiile importante!
 
 ==============================================================================
 SLIDE 6 · text + ilustrație
@@ -107,7 +111,7 @@ PE SLIDE:
   AI: Potrivit art. 60 din textul atașat, termenul general este de 30 de zile. Poate fi prelungit cu cel mult 15 zile, cu informarea scrisă a petiționarului.
 
 NOTIȚE:
-  A doua idee: asistentul are două surse. Memoria lui, adică ce a citit cândva, și ce îi dați voi în conversație.
+  A doua idee: AI are două surse. Memoria lui, adică ce a citit cândva, și ce îi dați voi în conversație.
 
   Din memorie, riscul e cel de pe slide-ul anterior: o lege veche sau un articol inventat. Când îi atașați documentul și îi cereți să răspundă doar din el, răspunsul se sprijină pe text. Și, foarte important, îl puteți verifica: deschideți documentul și căutați articolul 60.
 
@@ -129,7 +133,7 @@ PE SLIDE:
   [Notă] Pentru tot ce încarci se aplică aceleași reguli de date.
 
 NOTIȚE:
-  Ce îi puteți da asistentului, concret?
+  Ce îi puteți da AI-ului, concret?
 
   Text, lipit direct în conversație. Este forma cu care lucrează cel mai bine.
 
@@ -143,7 +147,7 @@ NOTIȚE:
 
   Și paginile web: îi dați un link sau îi cereți să caute pe internet.
 
-  Un singur avertisment, valabil pentru toate: ce încărcați pleacă la fel ca un text scris. Regulile de date din capitolul trei se aplică și pozelor, și fișierelor.
+  Un singur avertisment, valabil pentru toate: ce încărcați pleacă la fel ca un text scris.
 
 ==============================================================================
 SLIDE 8 · conținut
@@ -174,7 +178,7 @@ PE SLIDE:
   Limitele pe care trebuie să le ai mereu în minte.
 
 NOTIȚE:
-  Al doilea capitol: limitele. Nu ca să vă sperii, ci ca să știți unde să fiți atenți.
+  Al doilea capitol: limitele. Unde să fiți atenți.
 
 ==============================================================================
 SLIDE 10 · text + ilustrație
@@ -201,26 +205,6 @@ NOTIȚE:
 SLIDE 11 · text + ilustrație
 ==============================================================================
 Etichetă: Ce nu poate face
-TITLU: Nu lăsa un sistem să decidă despre oameni
-
-PE SLIDE:
-  [Notă] Deciziile despre drepturile unei persoane le ia un om. AI-ul poate pregăti, nu poate hotărî.
-  Autoritatea fiscală a fost sancționată pentru prelucrare ilegală și discriminatorie a datelor.
-  1. Un algoritm al fiscului olandez: Căuta fraude la alocațiile pentru îngrijirea copiilor.
-  2. Dubla cetățenie, factor de risc: Naționalitatea a devenit motiv de suspiciune.
-  3. Zeci de mii de familii: Etichetate greșit și obligate să returneze banii.
-
-NOTIȚE:
-  Al doilea tip de greșeală e mai grav, pentru că se repetă la mii de oameni deodată.
-
-  În Țările de Jos, autoritatea fiscală a folosit un sistem automat ca să depisteze fraudele la alocațiile pentru îngrijirea copiilor. Sistemul a tratat dubla cetățenie drept factor de risc. Zeci de mii de familii au fost etichetate drept fraudatoare și obligate să restituie ajutoarele, adesea pentru greșeli mici sau inexistente. Autoritatea a fost amendată, iar scandalul a dus în 2021 la demisia guvernului.
-
-  Nu era un chat ca cele de azi, dar lecția e aceeași: un sistem nu poate garanta că e imparțial. Orice decizie despre o persoană, o cerere aprobată sau respinsă, o evaluare, o sancțiune, o ia un om care a verificat.
-
-==============================================================================
-SLIDE 12 · text + ilustrație
-==============================================================================
-Etichetă: Ce nu poate face
 TITLU: Îți dă dreptate prea ușor
 
 PE SLIDE:
@@ -237,7 +221,7 @@ NOTIȚE:
   Soluția e să cereți explicit opusul. "Joacă rolul unui critic." "Cine ar fi dezavantajat?" "Care sunt trei argumente împotrivă?" Răspunsul devine mult mai util.
 
 ==============================================================================
-SLIDE 13 · CAPITOLUL 03 · început de capitol
+SLIDE 12 · CAPITOLUL 03 · început de capitol
 ==============================================================================
 TITLU: Reguli pentru date
 
@@ -248,7 +232,7 @@ NOTIȚE:
   Acum, capitolul cel mai important. Dacă greșim aici, greșeala nu mai poate fi reparată, pentru că textul a plecat deja din instituție.
 
 ==============================================================================
-SLIDE 14 · mesaj principal
+SLIDE 13 · mesaj principal
 ==============================================================================
 Etichetă: Testul simplu
 TITLU: Întreabă-te: aș putea publica textul ăsta mâine?
@@ -257,14 +241,14 @@ PE SLIDE:
   Dacă răspunsul este nu, textul nu intră într-un instrument AI public.
 
 NOTIȚE:
-  Un test pe care îl puteți face în două secunde, înainte de orice lipire în chat.
+  Un test pe care îl puteți face în două secunde, înainte de orice inserare în chat.
 
   Dacă textul ar putea apărea mâine pe site-ul instituției fără probleme, îl puteți folosi. Dacă nu, nu îl introduceți într-un instrument public.
 
-  De ce? Pentru că un text lipit într-un chat pleacă pe serverele unei firme private, de obicei din afara țării. Nu mai controlați ce se întâmplă cu el.
+  De ce? Pentru că un text inserat într-un chat pleacă pe serverele unei firme private, de obicei din afara țării. Nu mai controlați ce se întâmplă cu el.
 
 ==============================================================================
-SLIDE 15 · conținut
+SLIDE 14 · conținut
 ==============================================================================
 Etichetă: Reguli pentru date
 TITLU: Nu introduce niciodată
@@ -287,7 +271,7 @@ NOTIȚE:
   Și dacă nu sunteți siguri într-un caz anume, tratați textul ca fiind confidențial.
 
 ==============================================================================
-SLIDE 16 · conținut
+SLIDE 15 · conținut
 ==============================================================================
 Etichetă: Reguli pentru date
 TITLU: Anonimizează pe bune, nu doar numele
@@ -309,7 +293,7 @@ NOTIȚE:
   Regula: întrebați-vă dacă cineva care cunoaște comunitatea ar putea recunoaște persoana. Dacă da, mai scoateți detalii.
 
 ==============================================================================
-SLIDE 17 · conținut
+SLIDE 16 · conținut
 ==============================================================================
 Etichetă: Reguli pentru date
 TITLU: Verifică azi două setări
@@ -322,7 +306,7 @@ PE SLIDE:
   | Copilot | Profile › Privacy › Training on conversation activity | — |
 
 NOTIȚE:
-  Două setări pe care merită să le verificați chiar azi, după prelegere.
+  Două setări pe care merită să le verificați.
 
   Prima: antrenarea. Implicit, mai multe instrumente pot folosi conversațiile voastre ca să-și îmbunătățească modelele. Puteți opri asta din setări; pe slide aveți calea pentru fiecare.
 
@@ -333,7 +317,7 @@ NOTIȚE:
   Denumirile din meniuri se schimbă des; dacă nu le găsiți exact așa, căutați în setări secțiunea de confidențialitate sau Data controls.
 
 ==============================================================================
-SLIDE 18 · CAPITOLUL 04 · început de capitol
+SLIDE 17 · CAPITOLUL 04 · început de capitol
 ==============================================================================
 TITLU: Reguli de lucru
 
@@ -344,7 +328,7 @@ NOTIȚE:
   Capitolul patru: câteva obiceiuri de lucru. Fiecare vine cu motivul și cu ce faceți concret.
 
 ==============================================================================
-SLIDE 19 · text + ilustrație
+SLIDE 18 · text + ilustrație
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: O conversație, o sarcină
@@ -362,7 +346,7 @@ NOTIȚE:
   Deci: sarcină nouă, conversație nouă. Iar dacă ați lucrat mult într-una și simțiți că răspunsurile se strică, cereți-i un rezumat al deciziilor de până acum și lipiți-l într-o conversație nouă.
 
 ==============================================================================
-SLIDE 20 · conținut
+SLIDE 19 · conținut
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: Textul merge cel mai bine. Imaginile, mai greu.
@@ -379,7 +363,7 @@ NOTIȚE:
   Deci, când puteți, dați-i textul ca text: documentul Word original sau un PDF din care se poate copia textul. Iar dacă trebuie neapărat să-i dați o imagine, verificați fiecare cifră pe care a extras-o.
 
 ==============================================================================
-SLIDE 21 · conținut
+SLIDE 20 · conținut
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: Documentele lungi: spune-i unde să se uite
@@ -398,7 +382,7 @@ NOTIȚE:
   Ultimul punct e și verificarea voastră: deschideți două-trei pagini indicate și vedeți dacă scrie acolo ce zice el.
 
 ==============================================================================
-SLIDE 22 · conținut
+SLIDE 21 · conținut
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: Cifrele le calculezi tu
@@ -415,7 +399,7 @@ NOTIȚE:
   Ce faceți: cereți-i formula și o rulați voi în Excel. Iar orice cifră care ajunge într-un document, o căutați în sursa originală.
 
 ==============================================================================
-SLIDE 23 · conținut
+SLIDE 22 · conținut
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: Nu știe ce s-a schimbat recent
@@ -432,7 +416,7 @@ NOTIȚE:
   Unele instrumente caută și pe internet. E util, dar deschideți fiecare link: uneori sursa nu spune ce afirmă asistentul, alteori e un site din altă țară.
 
 ==============================================================================
-SLIDE 24 · text + ilustrație
+SLIDE 23 · text + ilustrație
 ==============================================================================
 Etichetă: Reguli de lucru
 TITLU: Textele publice le scrii tu. AI-ul le corectează.
@@ -453,7 +437,7 @@ NOTIȚE:
   De aceea, pentru textele publice: le scrieți voi, iar AI-ul vă ajută la tehnoredactare. Punctuație, diacritice, greșeli de tipar, o frază prea lungă. Observați cererea din dreapta: "nu schimba formulările" și "listează ce ai modificat". Așa textul rămâne al vostru, iar voi vedeți exact ce s-a schimbat.
 
 ==============================================================================
-SLIDE 25 · CAPITOLUL 05 · început de capitol
+SLIDE 24 · CAPITOLUL 05 · început de capitol
 ==============================================================================
 TITLU: Cum ceri
 
@@ -464,7 +448,7 @@ NOTIȚE:
   Capitolul cinci: cum formulăm cererile.
 
 ==============================================================================
-SLIDE 26 · conținut
+SLIDE 25 · conținut
 ==============================================================================
 Etichetă: Cum ceri
 TITLU: Pune-ți trei întrebări înainte de orice sarcină
@@ -487,7 +471,7 @@ NOTIȚE:
   Trei de da înseamnă că puteți merge mai departe.
 
 ==============================================================================
-SLIDE 27 · conținut
+SLIDE 26 · conținut
 ==============================================================================
 Etichetă: Cum ceri · CO-STAR
 TITLU: CO-STAR: șase lucruri de spus în cerere
@@ -514,7 +498,7 @@ NOTIȚE:
   Nu trebuie toate de fiecare dată. Dar cu cât lipsesc mai multe, cu atât asistentul completează mai mult de la el. Să vedem pe un exemplu.
 
 ==============================================================================
-SLIDE 28 · conținut
+SLIDE 27 · conținut
 ==============================================================================
 Etichetă: Cum ceri · CO-STAR
 TITLU: Construiește cererea literă cu literă
@@ -530,17 +514,15 @@ PE SLIDE:
   (R) Cel mult o pagină: trei semne, trei pași, un contact [de completat].
 
 NOTIȚE:
-  Acum construim o cerere pas cu pas, literă cu literă, pe un exemplu din domeniul nostru.
-
   Pornim de la cererea pe care o scrie aproape oricine: "Scrie ceva despre bullying pentru părinți". Răspunsul va fi un text general, care putea fi scris pentru orice țară și orice vârstă.
 
   [click] C, contextul: cine sunteți și ce s-a întâmplat. Fără nume, fără școală concretă.
 
   [click] O, obiectivul: ce trebuie să rezulte. O scrisoare cu un scop clar.
 
-  [click] S, stilul: simplu, fără jargon.
+  [click] S, stilul: simplu, fără termeni de specialitate.
 
-  [click] T, tonul: calm, empatic, nu alarmist. Pentru un subiect sensibil contează enorm.
+  [click] T, tonul: calm, empatic, nu alarmant. Pentru un subiect sensibil contează enorm.
 
   [click] A, audiența: cine citește. Părinți ai copiilor de zece, unsprezece ani.
 
@@ -549,7 +531,7 @@ NOTIȚE:
   Comparați cele două cereri. A doua v-a luat un minut în plus și vă scutește de trei runde de corecturi.
 
 ==============================================================================
-SLIDE 29 · text + ilustrație
+SLIDE 28 · text + ilustrație
 ==============================================================================
 Etichetă: Cum ceri
 TITLU: Corectează în loc să o iei de la capăt
@@ -571,7 +553,7 @@ NOTIȚE:
   Și una subestimată: lăsați-l să vă întrebe. Când sarcina e complicată, scrieți "înainte să începi, pune-mi întrebările de care ai nevoie". Întrebările lui vă arată ce informații lipseau din cerere.
 
 ==============================================================================
-SLIDE 30 · CAPITOLUL 06 · început de capitol
+SLIDE 29 · CAPITOLUL 06 · început de capitol
 ==============================================================================
 TITLU: Personalizează asistentul
 
@@ -582,7 +564,7 @@ NOTIȚE:
   Capitolul șase: personalizarea. Până acum am pus totul în cerere. Multe lucruri însă se repetă: cine sunteți, cum vreți să scrie, ce să evite. Le putem spune o singură dată.
 
 ==============================================================================
-SLIDE 31 · text + ilustrație
+SLIDE 30 · text + ilustrație
 ==============================================================================
 Etichetă: Personalizare
 TITLU: Spune-i o dată cine ești și cum lucrezi
@@ -602,10 +584,10 @@ NOTIȚE:
 
   Ce merită pus acolo: domeniul în care lucrați, limba, cu diacritice, lungimea răspunsurilor, ce să nu facă. Uitați-vă la exemplul din dreapta: patru fraze care schimbă fiecare răspuns de acum înainte. Ultima e cea mai valoroasă: "nu inventa, întreabă-mă".
 
-  Atenție: instrucțiunile sunt tot date trimise firmei. Puneți rolul, nu numele, IDNP-ul sau telefonul vostru.
+  Atenție: instrucțiunile sunt tot date trimise furnizorului. Puneți rolul, nu numele, IDNP-ul sau telefonul vostru.
 
 ==============================================================================
-SLIDE 32 · conținut
+SLIDE 31 · conținut
 ==============================================================================
 Etichetă: Personalizare
 TITLU: Arată-i cum scrii, nu doar descrie
@@ -624,7 +606,7 @@ NOTIȚE:
   Condiția e cea de la capitolul despre date: exemplele trebuie să fie fără date personale. Scoateți numele și adresele înainte.
 
 ==============================================================================
-SLIDE 33 · conținut
+SLIDE 32 · conținut
 ==============================================================================
 Etichetă: Personalizare
 TITLU: Alege tonul și formatul o singură dată
@@ -641,7 +623,7 @@ NOTIȚE:
   Pentru un text oficial, setarea care ajută cel mai mult e mai puține emoji și mai puține liste. Restul îl ajustați din cerere.
 
 ==============================================================================
-SLIDE 34 · text + ilustrație
+SLIDE 33 · text + ilustrație
 ==============================================================================
 Etichetă: Personalizare
 TITLU: Memoria: utilă, dar verific-o
@@ -661,7 +643,7 @@ NOTIȚE:
   Ce faceți: deschideți din când în când lista. În ChatGPT: Settings, Personalization, Memory, Manage. În Claude: Settings, Your Claude, butonul Manage de lângă memorie. Ștergeți ce nu e necesar. Iar pentru o întrebare izolată folosiți Temporary chat sau Incognito, care nu ajung în memorie.
 
 ==============================================================================
-SLIDE 35 · conținut
+SLIDE 34 · conținut
 ==============================================================================
 Etichetă: Personalizare
 TITLU: Ce pui unde
@@ -681,7 +663,7 @@ NOTIȚE:
   Și cererea: ce vreți acum, construită cu CO-STAR. Cu cât sunt mai bine puse primele două niveluri, cu atât cererea devine mai scurtă.
 
 ==============================================================================
-SLIDE 36 · CAPITOLUL 07 · început de capitol
+SLIDE 35 · CAPITOLUL 07 · început de capitol
 ==============================================================================
 TITLU: Proiecte: spațiul tău de lucru
 
@@ -692,7 +674,7 @@ NOTIȚE:
   Capitolul șapte: proiectele. Pentru sarcinile pe care le faceți săptămânal, e probabil funcția cea mai utilă.
 
 ==============================================================================
-SLIDE 37 · text + ilustrație
+SLIDE 36 · text + ilustrație
 ==============================================================================
 Etichetă: Proiecte
 TITLU: Folosește un proiect pentru sarcinile care se repetă
@@ -715,7 +697,7 @@ NOTIȚE:
   Avantajul: nu mai lipiți de fiecare dată același context. Iar pentru că pornește mereu de la aceleași instrucțiuni și aceleași modele, răspunsurile sunt mai constante de la o zi la alta.
 
 ==============================================================================
-SLIDE 38 · conținut
+SLIDE 37 · conținut
 ==============================================================================
 Etichetă: Proiecte
 TITLU: Unde găsești proiectele
@@ -731,7 +713,7 @@ NOTIȚE:
   Gemini și Copilot au o funcție asemănătoare, numită Notebooks.
 
 ==============================================================================
-SLIDE 39 · conținut
+SLIDE 38 · conținut
 ==============================================================================
 Etichetă: Proiecte
 TITLU: Creează un proiect în patru pași
@@ -755,7 +737,7 @@ NOTIȚE:
   Patru: lucrați în el. Și aici se aplică regula de mai devreme: fiecare sarcină nouă, o conversație nouă, dar în interiorul proiectului.
 
 ==============================================================================
-SLIDE 40 · text + ilustrație
+SLIDE 39 · text + ilustrație
 ==============================================================================
 Etichetă: Proiecte · Exemplu
 TITLU: Exemplu: proiectul "Răspunsuri la petiții"
@@ -781,7 +763,7 @@ NOTIȚE:
   Toate aceste materiale sunt în kitul de demonstrație, gata de încărcat.
 
 ==============================================================================
-SLIDE 41 · text + ilustrație
+SLIDE 40 · text + ilustrație
 ==============================================================================
 Etichetă: Proiecte · Exemplu
 TITLU: Cererea devine scurtă
@@ -790,21 +772,26 @@ PE SLIDE:
   Regulile, legea și modelul sunt deja în proiect. Lipești petiția, anonimizată, și atât.
   [Notă] Răspunsul pare gata de trimis. Nu este încă.
   [Chat]
-  Tu:
-  [Petiționarul] semnalează că iluminatul stradal de pe [strada] nu funcționează de trei luni.
-  AI: Model folosit: 2. Cu privire la: readresarea petiției... În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat [DE COMPLETAT: autoritatea competentă] în 5 zile lucrătoare...
+  Tu: Iluminatul stradal de pe [strada], spre [instituția de învățământ], nu funcționează de trei luni. Solicit repararea lui.
+  AI: Model folosit: 2, pentru că iluminatul stradal nu ține de competența instituției.
+  Cu privire la: readresarea petiției către autoritatea competentă
+  ...ține de competența [DE COMPLETAT: autoritatea competentă]. În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat...
 
 NOTIȚE:
   Acum folosim proiectul. Deschidem o conversație nouă în el și lipim petiția, deja anonimizată. Nu mai scriem nimic altceva: rolul, tonul, legea și structura sunt deja acolo.
 
-  Petiția e despre iluminatul stradal, care nu ține de competența noastră. Asistentul a recunoscut asta, a ales modelul de readresare și a citat articolul 74: cinci zile lucrătoare. Scrisoarea arată ca una de-a noastră: antet, număr, "cu privire la", semnătură. Iar autoritatea competentă, care nu era în fișiere, a marcat-o "de completat" în loc s-o ghicească.
+  Exemplul e petiția B din kit. O locuitoare semnalează că iluminatul stradal dintre stația de autobuz și școală nu funcționează de trei luni. Iluminatul stradal nu ține de competența noastră.
+
+  Observați prima linie a răspunsului: "Model folosit: 2", cu motivul. Asistentul a recunoscut că petiția trebuie readresată, a ales scrisoarea-model de readresare și a citat articolul 74: cinci zile lucrătoare.
+
+  Scrisoarea arată ca una de-a noastră: antet, număr, "cu privire la", semnătură, executor. Iar autoritatea competentă, care nu era în fișiere, a marcat-o "de completat" în loc s-o ghicească.
 
   Pare gata de trimis. Nu este încă. Urmează verificarea.
 
   [Demonstrație live: kitul "raspunsuri-la-petitii", petiția B.]
 
 ==============================================================================
-SLIDE 42 · conținut
+SLIDE 41 · conținut
 ==============================================================================
 Etichetă: Proiecte · Exemplu
 TITLU: Înainte să semnezi, verifici patru lucruri
@@ -829,7 +816,7 @@ NOTIȚE:
   Observați că lista din instrucțiuni, "de verificat de redactor", vă ajută exact cu asta.
 
 ==============================================================================
-SLIDE 43 · conținut
+SLIDE 42 · conținut
 ==============================================================================
 Etichetă: Proiecte
 TITLU: Un proiect nu e un loc mai sigur
@@ -849,7 +836,7 @@ NOTIȚE:
   Și dacă antrenarea pe conversații e pornită în cont, ea se aplică și aici. Încă un motiv s-o opriți.
 
 ==============================================================================
-SLIDE 44 · CAPITOLUL 08 · început de capitol
+SLIDE 43 · CAPITOLUL 08 · început de capitol
 ==============================================================================
 TITLU: Cazuri reale
 
@@ -860,7 +847,7 @@ NOTIȚE:
   Ultimul capitol: câteva sarcini reale. Pentru fiecare vedem problema, cum o rezolvăm corect cu AI și ce verificăm.
 
 ==============================================================================
-SLIDE 45 · text + ilustrație
+SLIDE 44 · text + ilustrație
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: Un ghid de 80 de pagini, rezumat
@@ -883,7 +870,7 @@ NOTIȚE:
   Ați câștigat o oră de citit și scris, fără să pierdeți controlul asupra conținutului.
 
 ==============================================================================
-SLIDE 46 · text + ilustrație
+SLIDE 45 · text + ilustrație
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: O recomandare, pe înțelesul părinților
@@ -903,7 +890,7 @@ NOTIȚE:
   Verificarea e cea mai importantă parte: comparați cele două texte frază cu frază. Simplificarea nu are voie să schimbe sensul. Uneori un "este necesar" devine "ar fi bine", iar asta schimbă tot.
 
 ==============================================================================
-SLIDE 47 · text + ilustrație
+SLIDE 46 · text + ilustrație
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: 200 de răspunsuri dintr-un chestionar
@@ -924,7 +911,7 @@ NOTIȚE:
   Două verificări. Citatele: căutați-le în fișier, cu Ctrl+F. Dacă un citat nu există, asistentul l-a compus, iar tema trebuie privită cu suspiciune. Și numerele: dacă vreți să spuneți "40% au menționat X", numărați voi în Excel. Vă amintiți regula: cifrele le calculați voi.
 
 ==============================================================================
-SLIDE 48 · text + ilustrație
+SLIDE 47 · text + ilustrație
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: Un seminar, pregătit în jumătate de oră
@@ -944,7 +931,7 @@ NOTIȚE:
   Ce primiți e un schelet. Conținutul de specialitate îl scrieți și îl verificați voi, după ghidurile oficiale. Asistentul vă scutește de pagina goală, nu de expertiză.
 
 ==============================================================================
-SLIDE 49 · text + ilustrație
+SLIDE 48 · text + ilustrație
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: Din notițe, un proces-verbal
@@ -964,7 +951,7 @@ NOTIȚE:
   Verificarea: citiți fiecare decizie și întrebați-vă dacă așa s-a hotărât. Asistentul tinde să "îmbunătățească" deciziile, să le facă mai ferme sau mai complete decât au fost.
 
 ==============================================================================
-SLIDE 50 · mesaj principal
+SLIDE 49 · mesaj principal
 ==============================================================================
 Etichetă: Cazuri reale
 TITLU: Nu-l folosi acolo unde e mai simplu fără
@@ -980,7 +967,7 @@ NOTIȚE:
   Merită folosit acolo unde ați văzut în cazurile de mai devreme: mult text de citit, de rezumat sau de rescris, sau o pagină goală de pornit.
 
 ==============================================================================
-SLIDE 51 · mesaj principal
+SLIDE 50 · mesaj principal
 ==============================================================================
 Etichetă: Final
 TITLU: Folosește-l des. Verifică de fiecare dată.
