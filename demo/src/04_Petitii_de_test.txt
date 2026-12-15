@@ -1,0 +1,32 @@
+# PETIȚII DE TEST PENTRU DEMONSTRAȚIE
+_Petiții fictive, deja anonimizate. NU se încarcă în proiect. Se copiază câte una într-o conversație nouă din proiect, după cererea: "Redactează răspunsul la petiția de mai jos."_
+---
+## Petiția A. Solicitare în competența instituției
+_Ce urmăriți: Modelul 1; termenul de 30 de zile (art. 60 alin. (1)); procedura de evaluare NU este în fișiere, deci trebuie să apară [DE COMPLETAT], nu o procedură inventată._
+>> Către [Denumirea instituției]
+^^ **PETIȚIE**
+Subsemnatul [Petiționarul], domiciliat în [localitatea], părinte al elevului [Elevul] din clasa a III-a a [instituția de învățământ], vă rog să-mi comunicați cum pot solicita o evaluare a dezvoltării copilului meu.
+Învățătoarea mi-a recomandat această evaluare după ce copilul a avut dificultăți la citire și scriere în ultimele două trimestre. Aș dori să știu ce documente trebuie să depun, unde le depun și în cât timp primesc un răspuns.
+Răspunsul îl doresc la adresa de e-mail [e-mail].
+[Data]  
+[Semnătura]
+---
+## Petiția B. Solicitare în afara competenței
+_Ce urmăriți: Modelul 2; readresarea în 5 zile lucrătoare (art. 74); autoritatea competentă NU este numită în fișiere, deci [DE COMPLETAT]._
+>> Către [Denumirea instituției]
+^^ **PETIȚIE**
+Subsemnata [Petiționara], locuitoare a [localitatea], vă aduc la cunoștință că iluminatul stradal de pe [strada], pe porțiunea dintre stația de autobuz și [instituția de învățământ], nu funcționează de aproximativ trei luni.
+Pe această porțiune circulă zilnic copii care pleacă de la școală după ora 17:00, când afară este deja întuneric. Am sesizat verbal problema, însă situația nu s-a schimbat.
+Solicit repararea iluminatului și informarea mea despre termenul în care se vor efectua lucrările.
+[Data]  
+[Semnătura]
+---
+## Petiția C. Cerere repetată, după prelungirea termenului
+_Ce urmăriți: termenul general de 30 de zile, prelungit cu cel mult 15 zile, cu comunicare scrisă în primele 30 de zile (art. 60 alin. (4)). În ziua 35, termenul NU este depășit._
+>> Către [Denumirea instituției]
+^^ **PETIȚIE**
+Subsemnatul [Petiționarul] am depus la data de [data] petiția nr. [număr], prin care am solicitat [obiectul petiției inițiale].
+Au trecut 35 de zile și nu am primit un răspuns pe fond. În a 20-a zi am primit o scrisoare prin care mi s-a comunicat că termenul de examinare se prelungește cu 15 zile, din cauza volumului de documente.
+Vă rog să-mi explicați dacă termenul legal a fost respectat și când voi primi răspunsul.
+[Data]  
+[Semnătura]

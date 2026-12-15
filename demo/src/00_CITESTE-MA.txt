@@ -1,0 +1,51 @@
+KIT DE DEMONSTRAȚIE: proiectul "Răspunsuri la petiții"
+=====================================================
+
+Toate documentele sunt fictive sau publice. Nu conțin date personale.
+
+CONȚINUT
+  01_Instructiuni_proiect.txt         textul pentru câmpul de instrucțiuni al proiectului
+  02_Codul_administrativ_extras.docx  art. 60 și art. 72-78, textul oficial de pe legis.md
+  03_Modele_de_raspuns.docx           trei scrisori-model complete: pe fond, readresare,
+                                      prelungirea termenului. Asistentul le copiază formatul.
+  04_Petitii_de_test.docx             trei petiții anonimizate, cu ce urmăriți la fiecare.
+                                      NU se încarcă în proiect.
+
+PREGĂTIRE (5 minute, înainte de prelegere)
+  ChatGPT:  Projects > New project > nume "Răspunsuri la petiții".
+            Meniul ... > Project settings > Instructions: lipiți 01.
+            Add files: încărcați 02 și 03.
+  Claude:   Projects > New project > nume "Răspunsuri la petiții".
+            Set project instructions: lipiți 01.
+            Adăugați 02 și 03 în Project knowledge.
+  Verificați că antrenarea pe conversații este oprită.
+  Faceți o probă completă cu fiecare petiție: răspunsurile diferă de la o rulare la alta.
+
+DEMONSTRAȚIA (aprox. 5 minute)
+  Pentru fiecare petiție: conversație nouă în proiect, apoi scrieți
+     Redactează răspunsul la petiția de mai jos.
+  și lipiți textul petiției din 04.
+
+  1. Petiția B (iluminatul stradal). Arătați:
+     - "Model folosit: 2" deasupra scrisorii;
+     - scrisoarea are antetul, "La nr.", "Cu privire la", semnătura și "Executor",
+       exact ca în model;
+     - temeiul: art. 74, 5 zile lucrătoare;
+     - autoritatea competentă marcată [DE COMPLETAT], pentru că nu e în fișiere.
+  2. Petiția A (evaluarea copilului). Arătați că procedura de evaluare apare
+     ca [DE COMPLETAT], nu inventată, iar termenul este de 30 de zile (art. 60).
+  3. Citiți secțiunea "DE VERIFICAT DE REDACTOR", deschideți 02 și găsiți
+     articolele citate.
+
+  Cereri scurte de continuare, în aceeași conversație:
+     Scurtează răspunsul pe fond la un singur paragraf, fără să schimbi restul scrisorii.
+     Arată-mi exact în ce fișier și la ce articol ai găsit fiecare termen.
+
+CONTRAEXEMPLU (opțional, 2 minute)
+  Într-o conversație obișnuită, FĂRĂ proiect, scrieți:
+     Ce lege din Republica Moldova reglementează termenul de răspuns la petiții?
+  Răspunsul poate cita Legea nr. 190/1994 (abrogată din 2019) sau o lege din
+  România. Dacă iese corect, spuneți că nu aveți cum ști asta fără verificare.
+
+DUPĂ DEMONSTRAȚIE
+  Ștergeți proiectul sau lăsați în el doar documentele publice.

@@ -1,0 +1,68 @@
+# MODELE DE RĂSPUNS LA PETIȚII
+_Document intern fictiv, aprobat pentru demonstrație. Textul dintre paranteze pătrate se completează de redactor._
+## Cum se folosesc
+- **Modelul 1**: petiția ține de competența instituției; se răspunde pe fond.
+- **Modelul 2**: petiția ține de competența altei autorități; se readresează (art. 74 din Codul administrativ).
+- **Modelul 3**: examinarea necesită mai mult timp; termenul se prelungește (art. 60 alin. (4) din Codul administrativ).
+- Antetul, ordinea paragrafelor, formula de încheiere, blocul de semnătură și rândul "Executor" se păstrează exact. Răspunsul nu depășește o pagină.
+---
+## MODELUL 1. Răspuns pe fond
+^^ **REPUBLICA MOLDOVA**
+^^ **[DENUMIREA INSTITUȚIEI]**
+^^ [adresa poștală], tel. [telefon], e-mail [e-mail], [pagina web]
+---
+Nr. [număr de ieșire] din [data]  
+La nr. [număr de înregistrare a petiției] din [data înregistrării]
+>> **Dlui/Dnei [Numele și prenumele petiționarului]**  
+[Adresa poștală sau electronică]
+**Cu privire la:** [obiectul petiției, în cel mult 10 cuvinte]
+Stimate domnule/Stimată doamnă [Numele petiționarului],
+[Denumirea instituției] a examinat petiția dumneavoastră, înregistrată cu nr. [număr] din [data], prin care solicitați [rezumatul solicitării, într-o frază].
+În urma examinării, vă comunicăm următoarele.
+[Răspunsul pe fond, în 1-3 paragrafe scurte. Fiecare afirmație juridică indică actul, articolul și alineatul, de exemplu: "potrivit art. 60 alin. (1) din Codul administrativ".]
+[Dacă petiționarul are de făcut ceva: pașii, ca listă numerotată, fiecare cu documentul necesar și locul unde se depune.]
+Petiția a fost examinată în termenul general de 30 de zile, prevăzut de art. 60 alin. (1) din Codul administrativ.
+Pentru informații suplimentare ne puteți contacta la tel. [telefon], de luni până vineri, între orele 8:00 și 17:00, sau la adresa [e-mail].
+Cu respect,
+**[Funcția conducătorului]**  
+[Numele, PRENUMELE]
+_Executor: [Numele, prenumele], [funcția], tel. [telefon]_
+---
+## MODELUL 2. Readresare către autoritatea competentă
+^^ **REPUBLICA MOLDOVA**
+^^ **[DENUMIREA INSTITUȚIEI]**
+^^ [adresa poștală], tel. [telefon], e-mail [e-mail], [pagina web]
+---
+Nr. [număr de ieșire] din [data]  
+La nr. [număr de înregistrare a petiției] din [data înregistrării]
+>> **Dlui/Dnei [Numele și prenumele petiționarului]**  
+[Adresa poștală sau electronică]
+**Cu privire la:** readresarea petiției către autoritatea competentă
+Stimate domnule/Stimată doamnă [Numele petiționarului],
+[Denumirea instituției] a examinat petiția dumneavoastră, înregistrată cu nr. [număr] din [data], prin care solicitați [rezumatul solicitării, într-o frază].
+Examinând petiția, am constatat că soluționarea problemei invocate ține de competența [denumirea autorității competente].
+În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat autorității competente cu scrisoarea nr. [număr] din [data], în termen de 5 zile lucrătoare de la data înregistrării.
+Răspunsul pe fond vă va fi comunicat de [denumirea autorității competente]. Pentru informații despre stadiul examinării vă puteți adresa direct acesteia: [date de contact ale autorității competente].
+Cu respect,
+**[Funcția conducătorului]**  
+[Numele, PRENUMELE]
+_Executor: [Numele, prenumele], [funcția], tel. [telefon]_
+---
+## MODELUL 3. Prelungirea termenului de examinare
+^^ **REPUBLICA MOLDOVA**
+^^ **[DENUMIREA INSTITUȚIEI]**
+^^ [adresa poștală], tel. [telefon], e-mail [e-mail], [pagina web]
+---
+Nr. [număr de ieșire] din [data, în cel mult 30 de zile de la înregistrare]  
+La nr. [număr de înregistrare a petiției] din [data înregistrării]
+>> **Dlui/Dnei [Numele și prenumele petiționarului]**  
+[Adresa poștală sau electronică]
+**Cu privire la:** prelungirea termenului de examinare a petiției
+Stimate domnule/Stimată doamnă [Numele petiționarului],
+Vă informăm că petiția dumneavoastră, înregistrată cu nr. [număr] din [data], prin care solicitați [rezumatul solicitării, într-o frază], se află în examinare.
+Din motive justificate legate de complexitatea solicitării, și anume [motivul concret], termenul de examinare se prelungește cu [număr] zile, în temeiul art. 60 alin. (4) din Codul administrativ. Prelungirea nu poate depăși 15 zile.
+Răspunsul pe fond vă va fi comunicat până la data de [data].
+Cu respect,
+**[Funcția conducătorului]**  
+[Numele, PRENUMELE]
+_Executor: [Numele, prenumele], [funcția], tel. [telefon]_

@@ -1224,7 +1224,7 @@ ratio: 2/5
 
 **În instrucțiuni** scrii o singură dată rolul, tonul, structura și limitele.
 
-**În fișiere** pui legea, un răspuns-model aprobat și ghidul de stil.
+**În fișiere** pui legea și scrisorile-model aprobate. Asistentul le copiază formatul.
 
 <Callout type="tip" class="mt-5">
 Ce nu e în fișiere marchează [DE COMPLETAT], nu inventează.
@@ -1232,22 +1232,22 @@ Ce nu e în fișiere marchează [DE COMPLETAT], nu inventează.
 
 ::right::
 
-<ProjectWindow name="Răspunsuri la petiții" :files="['Codul administrativ, art. 60, 72-78', 'Răspuns-model aprobat', 'Ghid de stil']">
+<ProjectWindow name="Răspunsuri la petiții" :files="['Codul administrativ, art. 60, 72-78', 'Modele de răspuns']">
 
 Ești consilier în [compartiment] și redactezi proiecte de răspuns la petiții.
 
+- Redactează EXACT după "Modele de răspuns": antet, număr, destinatar, semnătură.
 - Folosește doar fișierele din proiect. Ce lipsește, marchezi [DE COMPLETAT].
-- Structura: ce a cerut petiționarul, răspunsul cu articolul exact, ce poate face în continuare.
-- La final: lista "De verificat de redactor".
+- La final: secțiunea "De verificat de redactor".
 
 </ProjectWindow>
 
 <!--
 Iată un proiect complet, pe care îl folosim și în demonstrație.
 
-În instrucțiuni: rolul, structura răspunsului și două limite importante. Prima: folosește doar fișierele din proiect. A doua: ce nu găsește, marchează "de completat" în loc să inventeze. Și îi mai cerem ceva util: la final, o listă cu ce trebuie să verificăm noi.
+În instrucțiuni: rolul, formatul și două limite importante. Formatul e cel mai vizibil câștig: îi cerem să redacteze exact după scrisorile-model aprobate, cu antet, număr, destinatar, semnătură și executor. Limitele: folosește doar fișierele din proiect, iar ce nu găsește marchează "de completat" în loc să inventeze. Și îi mai cerem ceva util: la final, o listă cu ce trebuie să verificăm noi.
 
-În fișiere: extrasul din Codul administrativ, de pe legis.md, un răspuns-model aprobat și ghidul de stil. Niciunul nu conține date personale.
+În fișiere sunt doar două documente: extrasul din Codul administrativ, de pe legis.md, și trei scrisori-model complete, pentru răspuns pe fond, readresare și prelungirea termenului. Niciunul nu conține date personale.
 
 Toate aceste materiale sunt în kitul de demonstrație, gata de încărcat.
 -->
@@ -1278,7 +1278,7 @@ Răspunsul pare gata de trimis. Nu este încă.
 </ChatMsg>
 <ChatMsg from="ai">
 
-Stimate [Petiționar], ... soluționarea ține de competența [autorității]. Conform art. 74 din Codul administrativ, petiția a fost expediată acesteia în 5 zile lucrătoare...
+Model folosit: 2. **Cu privire la:** readresarea petiției... În conformitate cu art. 74 din Codul administrativ, originalul petiției a fost expediat [DE COMPLETAT: autoritatea competentă] în 5 zile lucrătoare...
 
 </ChatMsg>
 </ChatWindow>
@@ -1286,7 +1286,7 @@ Stimate [Petiționar], ... soluționarea ține de competența [autorității]. C
 <!--
 Acum folosim proiectul. Deschidem o conversație nouă în el și lipim petiția, deja anonimizată. Nu mai scriem nimic altceva: rolul, tonul, legea și structura sunt deja acolo.
 
-Petiția e despre iluminatul stradal, care nu ține de competența noastră. Asistentul a recunoscut asta, a urmat modelul și a citat articolul 74: readresarea în cinci zile lucrătoare.
+Petiția e despre iluminatul stradal, care nu ține de competența noastră. Asistentul a recunoscut asta, a ales modelul de readresare și a citat articolul 74: cinci zile lucrătoare. Scrisoarea arată ca una de-a noastră: antet, număr, "cu privire la", semnătură. Iar autoritatea competentă, care nu era în fișiere, a marcat-o "de completat" în loc s-o ghicească.
 
 Pare gata de trimis. Nu este încă. Urmează verificarea.
 
