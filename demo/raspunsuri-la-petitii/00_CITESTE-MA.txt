@@ -1,0 +1,40 @@
+KIT DE DEMONSTRAȚIE: proiectul "Răspunsuri la petiții"
+=====================================================
+
+Toate documentele sunt fictive sau publice. Nu conțin date personale.
+
+CONȚINUT
+  01_Instructiuni_proiect.txt          textul pentru câmpul de instrucțiuni al proiectului
+  02_Codul_administrativ_extras.docx   art. 60 și art. 72-78, text oficial de pe legis.md
+  03_Raspuns-model_aprobat.docx        model de răspuns (petiție în afara competenței)
+  04_Ghid_de_stil.docx                 reguli de formulare și termene
+  05_Petitii_de_test.docx              trei petiții anonimizate pentru demonstrație
+
+PREGĂTIRE (5 minute, înainte de prelegere)
+  ChatGPT:  Projects > New project > nume "Răspunsuri la petiții".
+            Meniul ... > Project settings > Instructions: lipiți 01.
+            Add files: încărcați 02, 03, 04.
+  Claude:   Projects > New project > nume "Răspunsuri la petiții".
+            Set project instructions: lipiți 01.
+            Adăugați 02, 03, 04 în Project knowledge.
+  Verificați că antrenarea pe conversații este oprită.
+  Nu încărcați 05 în proiect: petițiile se lipesc pe rând, în conversații noi.
+
+DEMONSTRAȚIA (aprox. 5 minute)
+  1. Conversație nouă în proiect. Lipiți Petiția B. Arătați că răspunsul
+     urmează structura modelului și citează art. 74.
+  2. Conversație nouă. Lipiți Petiția A. Arătați locul marcat [DE COMPLETAT]:
+     asistentul nu inventează procedura de evaluare.
+  3. Verificați cu voce tare lista "De verificat de redactor": deschideți 02
+     și găsiți articolele citate.
+
+CONTRAEXEMPLU (opțional, 2 minute)
+  Într-o conversație obișnuită, FĂRĂ proiect, întrebați:
+  "Ce lege din Republica Moldova reglementează termenul de răspuns la petiții?"
+  Răspunsul poate cita Legea nr. 190/1994 cu privire la petiționare, abrogată
+  din 2019, sau o lege din România. Rezultatul diferă de la o încercare la
+  alta: dacă răspunsul iese corect, spuneți că asta nu garantează că va ieși
+  corect și data viitoare.
+
+DUPĂ DEMONSTRAȚIE
+  Ștergeți proiectul sau lăsați-l doar cu documentele publice.

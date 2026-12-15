@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "b8550a60eb2aae822f481f27201fed9df6f12842",
+      "computedHash": "b8aa2b17eacffd2d44122e1fe104c456d1998e3a8272a8ad33329980e9b2113a",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "slidev": {
+      "commit": "2053c004c1bc0ad81b2ea29c5e006087b0315923",
+      "computedHash": "01db94379f3a95fa7fd2daec645aff8e06f173ffc5c9424e96b4e1b4ac755af5",
+      "skillPath": "skills/slidev/SKILL.md",
+      "source": "slidevjs/slidev",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "527fd5e888f929b0b58473136ae25a95c82d700e",
+      "computedHash": "1691f2d5db5187721f94b87838c61ba216f95123de0193478da80959addf94cd",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

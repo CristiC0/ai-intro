@@ -1,0 +1,90 @@
+/* Base slide typography. Layouts add structure; this file only sets defaults. */
+
+.slidev-layout {
+  font-family: var(--f-ui);
+  color: var(--c-ink);
+  background: var(--c-bg);
+  font-size: 1.25rem;
+  line-height: 1.55;
+  height: 100%;
+  position: relative;
+  -webkit-font-smoothing: antialiased;
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-family: var(--f-display);
+  color: var(--c-ink);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.slidev-layout h1 { font-size: 2.4rem; font-weight: 700; line-height: 1.12; margin: 0 0 0.6rem; }
+.slidev-layout h2 { font-size: 1.6rem; font-weight: 700; line-height: 1.2; margin: 0 0 0.5rem; }
+.slidev-layout h3 { font-size: 1.15rem; font-weight: 650; line-height: 1.3; margin: 0 0 0.3rem; }
+
+.slidev-layout p { margin: 0 0 0.75rem; text-wrap: pretty; }
+.slidev-layout strong { font-weight: 650; color: var(--c-ink); }
+.slidev-layout em { color: var(--c-ink-soft); }
+.slidev-layout a { color: var(--c-accent); text-decoration: underline; text-underline-offset: 3px; }
+
+.slidev-layout ul,
+.slidev-layout ol { margin: 0 0 0.75rem; padding-left: 1.3em; }
+/* UnoCSS preflight strips list markers; put them back for slide prose. */
+.slidev-layout ul { list-style: disc; }
+.slidev-layout ol { list-style: decimal; }
+.slidev-layout li { margin: 0.3rem 0; }
+.slidev-layout ul > li::marker { color: var(--c-aqua); }
+.slidev-layout ol > li::marker { color: var(--c-accent); font-weight: 700; font-family: var(--f-display); }
+
+.slidev-layout code {
+  font-family: var(--f-mono);
+  font-size: 0.9em;
+  background: var(--c-sunken);
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
+}
+
+/* Small uppercase label above a title (Verba's "kicker"). */
+.kicker {
+  font-family: var(--f-ui);
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+}
+
+.lead { font-size: 1.3rem; color: var(--c-ink-soft); line-height: 1.5; }
+.muted { color: var(--c-muted); }
+
+/* Lucide icons inherit currentColor; give them a sane default size inline. */
+.slidev-layout [class^='i-lucide-'],
+.slidev-layout [class*=' i-lucide-'] { vertical-align: -0.15em; }
+
+/* Tables: quiet, hairline rows, readable at screen-share size. */
+.slidev-layout table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+.slidev-layout th {
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--c-accent);
+  padding: 0.5rem 0.8rem;
+  border-bottom: 2px solid var(--c-rule);
+}
+.slidev-layout td { padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--c-rule); vertical-align: top; }
+.slidev-layout tr:last-child td { border-bottom: 0; }
+
+/* A planted mistake in a worked example: wavy red underline. */
+.flag {
+  text-decoration: underline wavy var(--c-bad);
+  text-underline-offset: 4px;
+  background: var(--c-bad-soft);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+/* A redacted span in an anonymisation example. */
+.redact { background: var(--c-ink); color: var(--c-ink); border-radius: 3px; padding: 0 4px; user-select: none; }
+.placeholder { background: var(--c-accent-soft); color: var(--c-accent); border-radius: 3px; padding: 0 4px; font-weight: 600; }

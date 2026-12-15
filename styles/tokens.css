@@ -1,0 +1,45 @@
+/*
+ * Design tokens, adapted from Verba's "Tidewater" palette:
+ * cool sea-glass paper, deep-water ink, teal accent, bright aqua for decoration only.
+ * Never hardcode a hex value in a layout or component: use these.
+ */
+:root {
+  /* surfaces */
+  --c-bg: #edf5f6;          /* slide background */
+  --c-surface: #fafdfd;     /* cards, chat window */
+  --c-sunken: #dfebee;      /* tracks, inactive fills */
+  --c-rule: #c8dce1;        /* hairlines and borders */
+
+  /* text */
+  --c-ink: #0d2633;
+  --c-ink-soft: #2e4a58;
+  --c-muted: #5e7985;
+
+  /* brand */
+  --c-accent: #0b6e85;      /* teal: links, kickers, icons, primary marks */
+  --c-accent-ink: #f3fbfc;  /* text on accent */
+  --c-accent-soft: #d2eaf0; /* tinted panels */
+  --c-aqua: #2db4c3;        /* decoration only: ripples, bars. Too light for text */
+  --c-hero: #0b6e85;        /* solid feature slab (section slides) */
+  --c-hero-ink: #f3fbfc;
+
+  /* meaning */
+  --c-good: #147f67;
+  --c-good-soft: #d3ede5;
+  --c-bad: #bd423a;
+  --c-bad-soft: #f6dfdc;
+  --c-warn: #a9741b;
+  --c-warn-soft: #f4e8d2;
+
+  /* shape */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-pill: 999px;
+  --shadow: 0 1px 2px rgb(13 38 51 / 0.06), 0 6px 18px rgb(13 38 51 / 0.07);
+
+  /* type */
+  --f-display: 'Manrope Variable', 'Inter Variable', system-ui, sans-serif;
+  --f-ui: 'Inter Variable', system-ui, sans-serif;
+  --f-mono: ui-monospace, 'JetBrains Mono', monospace;
+}
