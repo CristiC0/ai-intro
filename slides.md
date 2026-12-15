@@ -319,38 +319,6 @@ De aceea regula e simplă: orice articol de lege, orice cifră, orice sursă cit
 ---
 layout: split
 kicker: Ce nu poate face
-ratio: 1/2
----
-
-# Nu lăsa un sistem să decidă despre oameni
-
-::left::
-
-<Steps vertical :items="[
-  { title: 'Un algoritm al fiscului olandez', text: 'Căuta fraude la alocațiile pentru îngrijirea copiilor.' },
-  { title: 'Dubla cetățenie, factor de risc', text: 'Naționalitatea a devenit motiv de suspiciune.' },
-  { title: 'Zeci de mii de familii', text: 'Etichetate greșit și obligate să returneze banii.' },
-]" />
-
-::right::
-
-<Callout type="rule" title="Regula">
-Deciziile despre drepturile unei persoane le ia un om. AI-ul poate pregăti, nu poate hotărî.
-</Callout>
-
-<p class="muted mt-4">Autoritatea fiscală a fost sancționată pentru prelucrare ilegală și discriminatorie a datelor.</p>
-
-<!--
-Al doilea tip de greșeală e mai grav, pentru că se repetă la mii de oameni deodată.
-
-În Țările de Jos, autoritatea fiscală a folosit un sistem automat ca să depisteze fraudele la alocațiile pentru îngrijirea copiilor. Sistemul a tratat dubla cetățenie drept factor de risc. Zeci de mii de familii au fost etichetate drept fraudatoare și obligate să restituie ajutoarele, adesea pentru greșeli mici sau inexistente. Autoritatea a fost amendată, iar scandalul a dus în 2021 la demisia guvernului.
-
-Nu era un chat ca cele de azi, dar lecția e aceeași: un sistem nu poate garanta că e imparțial. Orice decizie despre o persoană, o cerere aprobată sau respinsă, o evaluare, o sancțiune, o ia un om care a verificat.
--->
-
----
-layout: split
-kicker: Ce nu poate face
 ratio: 3/5
 ---
 

@@ -21,7 +21,6 @@ Pe slide-ul "Ce instrument alegi" sunt descrise funcțiile, nu o clasificare. Nu
 | Slide | Afirmația | Sursa |
 |---|---|---|
 | Sună sigur chiar când greșește | Exemplul de chat este construit pentru prelegere. Corect: art. 60, 30 de zile | Codul administrativ, art. 60 |
-| Nu lăsa un sistem să decidă | Cazul olandez al alocațiilor pentru îngrijirea copiilor | Documentul sursă `Material_instruire_AI.docx`, paragraful despre imparțialitate, nota 31. Amenda de 2,75 mil. € dată de autoritatea olandeză pentru protecția datelor: [iapp.org](https://iapp.org/news/a/dutch-dpa-fines-tax-authority-2-75m-euros). Demisia guvernului Rutte în ianuarie 2021: o știre de presă din acea lună, oricare ⚠️ |
 | Textele publice le scrii tu | Google marchează textele generate de Gemini cu SynthID | [deepmind.google/models/synthid](https://deepmind.google/models/synthid/) ⚠️ |
 | | Regulamentul UE privind IA cere furnizorilor să marcheze conținutul generat, într-un format citibil de mașină | Regulamentul (UE) 2024/1689, art. 50 alin. (2), [eur-lex.europa.eu](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) ⚠️ Data aplicării poate fi decalată prin pachetul Digital Omnibus |
 | Îți dă dreptate prea ușor | Tendința de a confirma ce crede utilizatorul | Documentul sursă, secțiunea "Prejudecata de confirmare" |

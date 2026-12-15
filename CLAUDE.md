@@ -20,7 +20,7 @@ references live in `docs/content-plan.md` §B.
 
 ## Status
 
-Deck written: 51 slides in `slides.md`, each with presenter notes. Sources for every claim
+Deck written: 50 slides in `slides.md`, each with presenter notes. Sources for every claim
 are in `docs/surse.md` (not on slides). `docs/content-plan.md` is the earlier plan (v3);
 the deck has since diverged (personalisation and real-use-case chapters, no separate
 example or verification chapters). Live-demo kit: `demo/raspunsuri-la-petitii.zip`.
